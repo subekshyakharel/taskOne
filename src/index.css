@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;700&display=swap');
+
+/* --------------------------------------------------
+   Global
+-------------------------------------------------- */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1213px;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+.heading {
+  max-width: 1045px;
+  margin: 53px auto 0;
+}
+
+/* --------------------------------------------------
+   Feature Section
+-------------------------------------------------- */
+.feature_note {
+  font-family: "Fustat", sans-serif;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.2;
+  color: rgba(51, 51, 51, 1);
+}
+
+.feature-section {
+  margin-top: 30px;
+}
+
+.feature-content {
+  width: 453px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.feature-subtitle {
+  font-family: "Fustat", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--Black-Black900, rgba(65, 65, 65, 1));
+}
+
+.feature-title {
+  font-family: "Nohemi";
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 120%;
+  margin: 0;
+}
+
+.green {
+  color: var(--Primary-Primary500, rgba(29, 160, 119, 1));
+}
+
+/* --------------------------------------------------
+   Grid
+-------------------------------------------------- */
+.grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(2, 592px);
+  gap: 32px;
+}
+
+/* --------------------------------------------------
+   Card Base
+-------------------------------------------------- */
+.card {
+  position: relative;
+  width: 592px;
+  height: 341px;
+  border-radius: 30px;
+  background: rgb(244, 91, 91);
+  padding-top: 58px;
+  overflow: visible;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.card-clarity {
+  background: rgb(244, 91, 91);
+  padding-left: 206px;
+  text-align: right;
+}
+
+.card-doing {
+  background: #629cab;
+  padding-left: 35px;
+}
+
+.card-support {
+  background: #7a6fba;
+  padding-left: 206px;
+  text-align: right;
+}
+
+.card-showcase {
+  background: #b69668;
+  padding-left: 35px;
+}
+
+.card-content {
+  width: 351px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.card-title,
+.card-subtitle,
+.card-description {
+  margin: 0;
+}
+
+.card-content-title {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-title {
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: #fff;
+}
+
+.card-subtitle {
+  font-family: "Outfit", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.card-description {
+  font-family: Outfit, sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: #fff;
+}
+
+/* --------------------------------------------------
+   Card Images
+-------------------------------------------------- */
+.card-img {
+  position: absolute;
+  height: auto;
+  z-index: 3;
+  animation: floatUpDown 2s ease-in-out infinite;
+  filter: drop-shadow(0px 20px 40px rgba(16, 24, 40, 0.1))
+          drop-shadow(0px 20px 40px rgba(16, 24, 40, 0.05));
+}
+
+@keyframes floatUpDown {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.img-clarity { left: -290px; top: -30px; }
+.img-doing { right: -8px; top: -50px; }
+.img-support { left: -79px; top: 106px; }
+.img-showcase { right: -50px; bottom: -60px; }
+
+/* --------------------------------------------------
+   Slide Card
+-------------------------------------------------- */
+.slide-card {
+  position: relative;
+  width: 592px;
+  height: 341px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.slide-card-text {
+  position: absolute;
+  top: 34px;
+  left: 90px;
+  width: 260px;
+  margin: 0;
+  color: white;
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  z-index: 3;
+}
+
+.slide-card-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f1f1;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.slide-card-arrow-left { left: 10px; }
+.slide-card-arrow-right { right: 10px; }
+
+.slide-card-image {
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+  max-width: 352px;
+  height: auto;
+  z-index: 2;
+}
+
+.slide-card-doing {
+  background: #629cab;
+}
+
+.cutout {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.cutout-left { left: -70px; }
+.cutout-right { right: -70px; }
+
+/* --------------------------------------------------
+   Hover States
+-------------------------------------------------- */
+/* .card-default-hover, */
+.card-hover {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.card-default-hover {
+  opacity: 1;
+  z-index: 2;
+  transform: translateX(0);
+}
+
+.card-hover {
+  opacity: 0;
+  z-index: 3;
+  transform: translateX(40px);
+  pointer-events: none;
+}
+
+.has-hover:hover .card-default-hover {
+  opacity: 0;
+  transform: translateX(-20px) scale(0.98);
+}
+
+.has-hover:hover .card-hover {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.card-default {
+  width: 100%;
+  height: 100%;
+}

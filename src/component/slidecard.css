@@ -1,0 +1,57 @@
+.slide-card {
+  position: relative;
+  width: 592px;
+  height: 341px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.slide-card-text {
+  position: absolute;
+  top: 34px;
+  left: 90px;
+  width: 260px;
+  margin: 0;
+  color: white;
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  z-index: 3;
+}
+
+.slide-card-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 68px;
+  height: 68px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f1f1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.slide-card-arrow-left {
+  left: 18px;
+}
+
+.slide-card-arrow-right {
+  right: 18px;
+}
+
+.slide-card-image {
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+  width: 420px;
+  height: auto;
+  z-index: 2;
+}
+
+.slide-card-doing {
+  background: #629cab;
+}
